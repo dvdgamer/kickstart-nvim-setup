@@ -113,7 +113,6 @@ return {
     priority = 1000,
     name = 'rose-pine',
     config = function()
-      -- Setup default (transparent)
       require('rose-pine').setup {
         variant = 'auto',
         dark_variant = 'main',
